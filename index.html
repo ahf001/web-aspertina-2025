@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aspertina – Asosiasi Peranakan Tionghoa Indonesia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900?family=Homemade+Apple&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Homemade+Apple&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+
+
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="nav-content">
+                <div class="logo"><img src="img/ASPlogo.png" class="responsive">
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="desktop-menu">
+                    <a href="index.html" class="nav-link active">BERANDA</a>
+                    <a href="tentang.html" class="nav-link">ASPERTINA</a>
+                    <a href="dunia-peranakan.html" class="nav-link">DUNIA PERANAKAN</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <svg class="menu-icon" id="menuIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                    <svg class="close-icon hidden" id="closeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div class="mobile-menu hidden" id="mobileMenu">
+                <a href="index.html" class="mobile-nav-link">Beranda</a>
+                <a href="tentang.html" class="mobile-nav-link">Tentang Aspertina</a>
+                <a href="dunia-peranakan.html" class="mobile-nav-link">Dunia Peranakan</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        Melestarikan Warisan Budaya Peranakan Tionghoa<br>sebagai bagian dari budaya Indonesia
+                    </h1>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Aspertina Section -->
+    <section class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="img/about-image.png" alt="Wanita Peranakan dengan Kebaya Encim" class="about-img">
+                </div>
+                <div class="about-content">
+                    <h2 class="about-title">Tentang Aspertina</h2>
+                    <h3 class="about-subtitle">Mengenal lebih jauh Asosiasi Peranakan Tionghoa Indonesia</h3>
+                    <p class="about-text">
+                        Aspertina, singkatan dari Asosiasi Peranakan Tionghoa Indonesia, merupakan organisasi nirlaba yang 
+                        berkomitmen melestarikan seni dan budaya Peranakan Tionghoa sebagai bagian integral dari kekayaan 
+                        budaya bangsa Indonesia.
+                    </p>
+                    <p class="about-text">
+                        Kami hadir untuk memperkenalkan kembali nilai-nilai luhur budaya Peranakan kepada masyarakat luas, 
+                        khususnya generasi muda, melalui kegiatan edukatif, pertunjukan seni, kolaborasi lintas komunitas, 
+                        serta program-program pembinaan budaya.
+                    </p><br>
+                    <a href="tentang.html" class="cta-button">Tentang Aspertina
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dunia Peranakan Section -->
+    <section class="articles-section">
+        <div class="container">
+            <div class="articles-header">
+                <h2 class="about-title">Dunia Peranakan</h2>
+                <p class="about-subtitle">
+                    Berita, cerita, dan inspirasi seputar budaya Peranakan di Indonesia
+                </p>
+            </div>
+
+            <div class="articles-grid">
+                <div class="article-card">
+                    <img src="https://images.pexels.com/photos/6541769/pexels-photo-6541769.jpeg?auto=compress&cs=tinysrgb&w=800" 
+                         alt="Batik Encim" 
+                         class="article-image">
+                    <div class="article-content">
+                        <h3 class="article-title">Keindahan Batik Encim dan Filosofinya</h3>
+                        <p class="article-teaser">
+                            Mengenal batik khas Peranakan dengan warna-warna cerah dan makna mendalam di balik setiap motifnya.
+                        </p>
+                        <a href="dunia-peranakan.html" class="article-button">Lengkap</a>
+                    </div>
+                </div>
+
+                <div class="article-card">
+                    <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=800" 
+                         alt="Kuliner Peranakan" 
+                         class="article-image">
+                    <div class="article-content">
+                        <h3 class="article-title">Kuliner Peranakan: Warisan yang Menggugah Selera</h3>
+                        <p class="article-teaser">
+                            Dari laksa hingga kue keranjang, kuliner Peranakan adalah cermin sejarah yang lezat dan kaya rasa.
+                        </p>
+                        <a href="dunia-peranakan.html" class="article-button">Lengkap</a>
+                    </div>
+                </div>
+
+                <div class="article-card">
+                    <img src="https://images.pexels.com/photos/1832323/pexels-photo-1832323.jpeg?auto=compress&cs=tinysrgb&w=800" 
+                         alt="Arsitektur Peranakan" 
+                         class="article-image">
+                    <div class="article-content">
+                        <h3 class="article-title">Rumah Tua dan Arsitektur Peranakan di Jakarta Lama</h3>
+                        <p class="article-teaser">
+                            Jejak arsitektur budaya Tionghoa dan Nusantara yang menyatu indah dalam bangunan-bangunan lawas.
+                        </p>
+                        <a href="dunia-peranakan.html" class="article-button">Lengkap</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Activities Section -->
+    <section class="activities-section">
+        <div class="container">
+            <h1>Rekam Jejak</h1>
+            <p class="activities-subtitle">Beberapa Kegiatan Sosial Budaya yang pernah diadakan oleh Aspertina</p>
+
+  <!-- Radio Buttons -->
+  <input type="radio" name="slider" id="slide1" checked>
+  <input type="radio" name="slider" id="slide2">
+  <input type="radio" name="slider" id="slide3">
+  <input type="radio" name="slider" id="slide4">
+
+  <!-- Slides -->
+  <div class="slider">
+    <div class="slide s1" style="background-image: url('img/slide1.jpg?text=Slide+1');">
+      <div class="slide-content">
+        <h1>Kondangan Peranakan 2012</h1>
+        <p>Hotel Mulia, Jakarta - November 2012</p>
+      </div>
+    </div>
+    <div class="slide s2" style="background-image: url('img/slide2.jpg?text=Slide+2');">
+      <div class="slide-content">
+        <h1>Baba Nyonya Convention 2014</h1>
+        <p>Sahid Jaya Hotel, Jakarta - November 2014</p>
+      </div>
+    </div>
+    <div class="slide s3" style="background-image: url('img/slide3.jpg?text=Slide+3');">
+      <div class="slide-content">
+        <h1>Kondangan Peranakan 2016</h1>
+        <p>Hotel Fairmont, Jakarta - November 2016</p>
+      </div>
+
+    </div>
+    <div class="slide s4" style="background-image: url('img/slide4.jpg?text=Slide+4');">
+      <div class="slide-content">
+        <h1>Passer Taon Baroe</h1>
+        <p>Kota Kasablanka, Jakarta - Januari 2019</p>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Navigation -->
+  <div class="navigation">
+    <label for="slide1"></label>
+    <label for="slide2"></label>
+    <label for="slide3"></label>
+    <label for="slide4"></label>
+  </div>
+
+
+<!--            <div class="activities-content">
+                <div class="activities-text">
+                    <p class="activities-caption">
+                        Cuplikan dari pertunjukan budaya dan pelatihan tari khas Peranakan yang digelar Aspertina di Jakarta.
+                    </p>
+                </div>
+            </div> -->
+
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+                <div class="footer-brand">
+                    <div class="footer-logo"><img src="img/ASPlogo_white.png" class="reponsive">
+                    </div>
+                </div>
+                <div class="footer-contact">
+                    <div class="footer-contact-info">
+                        <p>88 Building @ Kota Kasablanka. Tebet. Jakarta 12870. Indonesia.</p>
+                    </div>
+                </div>
+                <div class="footer-sosmed">
+                    <span class="sosmed-icon" style="margin-left: 60px;"><a href="mailto:info@aspertina.org"><img src="img/icons8-mail-50.png" width="28px"></a></span>  
+                    <span class="sosmed-icon"><a href="https://www.facebook.com/Aspertina" target="_blank"><img src="img/icons8-facebook-logo-50.png" width="28px"></a></span>
+                    <span class="sosmed-icon"><a href="https://www.instagram.com/aspertina_id" target="_blank"><img src="img/icons8-instagram-logo-64.png" width="30px"></a></span>
+                    <span class="sosmed-icon"><a href="https://www.tiktok.com/@aspertina" target="_blank"><img src="img/icons8-tiktok-logo-64.png" width="38px"></a></span>
+                    <span class="sosmed-icon"><a href="https://www.youtube.com/@AspertinaID" target="_blank"><img src="img/icons8-youtube-logo-50.png" width="40px"></a></span>
+                </div>
+            <hr class="footer-divider">
+            
+            <div class="footer-copyright">
+                <p>&copy; 2025 Aspertina – Asosiasi Peranakan Tionghoa Indonesia. Seluruh hak cipta dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

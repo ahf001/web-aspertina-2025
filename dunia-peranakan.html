@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dunia Peranakan – Asosiasi Peranakan Tionghoa Indonesia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="nav-content">
+                <div class="logo"><img src="img/ASPlogo.png" class="responsive">
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="desktop-menu">
+                    <a href="index.html" class="nav-link">BERANDA</a>
+                    <a href="tentang.html" class="nav-link">ASPERTINA</a>
+                    <a href="dunia-peranakan.html" class="nav-link active">DUNIA PERANAKAN</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <svg class="menu-icon" id="menuIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                    <svg class="close-icon hidden" id="closeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div class="mobile-menu hidden" id="mobileMenu">
+                <a href="index.html" class="mobile-nav-link">Beranda</a>
+                <a href="tentang.html" class="mobile-nav-link">Tentang Aspertina</a>
+                <a href="dunia-peranakan.html" class="mobile-nav-link">Dunia Peranakan</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Dunia Peranakan</h1>
+            <p class="page-subtitle">Berita, cerita, dan inspirasi seputar budaya Peranakan di Indonesia</p>
+        </div>
+    </section>
+
+
+    <!-- Articles Grid -->
+    <section class="articles-listing">
+        <div class="container">
+
+            <div class="articles-grid">
+                <article class="article-card">
+                    <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=800" 
+                         alt="Kuliner Peranakan" class="article-image">
+                    <div class="article-content">
+                        <span class="article-category">Kuliner</span>
+                        <h3 class="article-title">Kuliner Peranakan: Warisan yang Menggugah Selera</h3>
+                        <p class="article-teaser">
+                            Dari laksa hingga kue keranjang, kuliner Peranakan adalah cermin sejarah yang lezat dan kaya rasa.
+                        </p>
+                        <div class="article-meta">
+                            <span class="meta-date">12 Januari 2025</span>
+                            <span class="meta-read-time">5 min baca</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <img src="https://images.pexels.com/photos/1832323/pexels-photo-1832323.jpeg?auto=compress&cs=tinysrgb&w=800" 
+                         alt="Arsitektur Peranakan" class="article-image">
+                    <div class="article-content">
+                        <span class="article-category">Sejarah</span>
+                        <h3 class="article-title">Rumah Tua dan Arsitektur Peranakan di Jakarta Lama</h3>
+                        <p class="article-teaser">
+                            Jejak arsitektur budaya Tionghoa dan Nusantara yang menyatu indah dalam bangunan-bangunan lawas.
+                        </p>
+                        <div class="article-meta">
+                            <span class="meta-date">10 Januari 2025</span>
+                            <span class="meta-read-time">7 min baca</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <img src="https://images.pexels.com/photos/7578830/pexels-photo-7578830.jpeg?auto=compress&cs=tinysrgb&w=800" 
+                         alt="Tari Peranakan" class="article-image">
+                    <div class="article-content">
+                        <span class="article-category">Seni & Budaya</span>
+                        <h3 class="article-title">Tari Tradisional Peranakan: Gerakan yang Bercerita</h3>
+                        <p class="article-teaser">
+                            Setiap gerakan dalam tari Peranakan memiliki makna dan cerita yang mendalam tentang kehidupan sehari-hari.
+                        </p>
+                        <div class="article-meta">
+                            <span class="meta-date">8 Januari 2025</span>
+                            <span class="meta-read-time">6 min baca</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <img src="https://images.pexels.com/photos/6050955/pexels-photo-6050955.jpeg?auto=compress&cs=tinysrgb&w=800" 
+                         alt="Festival Peranakan" class="article-image">
+                    <div class="article-content">
+                        <span class="article-category">Komunitas</span>
+                        <h3 class="article-title">Festival Peranakan 2024: Merayakan Keberagaman</h3>
+                        <p class="article-teaser">
+                            Laporan lengkap dari Festival Peranakan tahunan yang menampilkan berbagai aspek budaya.
+                        </p>
+                        <div class="article-meta">
+                            <span class="meta-date">5 Januari 2025</span>
+                            <span class="meta-read-time">4 min baca</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <img src="https://images.pexels.com/photos/8939854/pexels-photo-8939854.jpeg?auto=compress&cs=tinysrgb&w=800" 
+                         alt="Kebaya Encim" class="article-image">
+                    <div class="article-content">
+                        <span class="article-category">Seni & Budaya</span>
+                        <h3 class="article-title">Kebaya Encim: Keanggunan dalam Setiap Jahitan</h3>
+                        <p class="article-teaser">
+                            Mengenal lebih dekat kebaya khas Peranakan dengan detail bordir yang memukau dan makna filosofis.
+                        </p>
+                        <div class="article-meta">
+                            <span class="meta-date">3 Januari 2025</span>
+                            <span class="meta-read-time">5 min baca</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=800" 
+                         alt="Perayaan Imlek" class="article-image">
+                    <div class="article-content">
+                        <span class="article-category">Sejarah</span>
+                        <h3 class="article-title">Tradisi Imlek dalam Keluarga Peranakan</h3>
+                        <p class="article-teaser">
+                            Bagaimana keluarga Peranakan merayakan Tahun Baru Imlek dengan tradisi yang unik dan bermakna.
+                        </p>
+                        <div class="article-meta">
+                            <span class="meta-date">1 Januari 2025</span>
+                            <span class="meta-read-time">6 min baca</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="pagination">
+                <button class="pagination-btn" disabled>PREV</button>
+                <div class="pagination-numbers">
+                    <button class="pagination-number active">1</button>
+                    <button class="pagination-number">2</button>
+                    <span class="pagination-dots">...</span>
+                    <button class="pagination-number">5</button>
+                </div>
+                <button class="pagination-btn">NEXT</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+                <div class="footer-brand">
+                    <div class="footer-logo"><img src="img/ASPlogo_white.png" class="reponsive">
+                    </div>
+                </div>
+                <div class="footer-contact">
+                    <div class="footer-contact-info">
+                        <p>88 Building @ Kota Kasablanka. Tebet. Jakarta 12870. Indonesia.</p>
+                    </div>
+                </div>
+                <div class="footer-sosmed">
+                    <span class="sosmed-icon" style="margin-left: 60px;"><a href="mailto:info@aspertina.org"><img src="img/icons8-mail-50.png" width="28px"></a></span>  
+                    <span class="sosmed-icon"><a href="https://www.facebook.com/Aspertina" target="_blank"><img src="img/icons8-facebook-logo-50.png" width="28px"></a></span>
+                    <span class="sosmed-icon"><a href="https://www.instagram.com/aspertina_id" target="_blank"><img src="img/icons8-instagram-logo-64.png" width="30px"></a></span>
+                    <span class="sosmed-icon"><a href="https://www.tiktok.com/@aspertina" target="_blank"><img src="img/icons8-tiktok-logo-64.png" width="38px"></a></span>
+                    <span class="sosmed-icon"><a href="https://www.youtube.com/@AspertinaID" target="_blank"><img src="img/icons8-youtube-logo-50.png" width="40px"></a></span>
+                </div>
+            <hr class="footer-divider">
+            
+            <div class="footer-copyright">
+                <p>&copy; 2025 Aspertina – Asosiasi Peranakan Tionghoa Indonesia. Seluruh hak cipta dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
